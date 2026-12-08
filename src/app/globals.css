@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --uloma-linen: #f3ebdd;
+  --uloma-navy: #172a45;
+  --uloma-amber: #d99a2b;
+}
+
+@theme inline {
+  --color-linen: var(--uloma-linen);
+  --color-navy: var(--uloma-navy);
+  --color-amber: var(--uloma-amber);
+  --font-sans: Arial, Helvetica, sans-serif;
+  --font-mono: "Courier New", monospace;
+}
+
+html {
+  min-height: 100%;
+  background: var(--uloma-linen);
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: var(--uloma-linen);
+  color: var(--uloma-navy);
+  font-family: Arial, Helvetica, sans-serif;
+}
